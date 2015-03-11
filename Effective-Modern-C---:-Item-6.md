@@ -1,4 +1,4 @@
-#Item 6: Use the explicitly typed initializer idiom when auto deduces undesired types.#
+#Item 6: Use the `explicitly typed initializer idiom` when auto deduces undesired types.#
 
 Item 5에서 본 바와 같이 `auto`를 사용한 선언에는 여러 이점이 있으나 때로는 의도와 맞지 않는 경우도 생긴다. 예를 들어 `Widget` 인스턴스를 받아서 `std::vector<bool>`을 리턴하는 함수가 있다고 하자.     
 
