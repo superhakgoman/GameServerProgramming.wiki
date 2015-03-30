@@ -77,10 +77,10 @@
 
 * ![TCP Connection termination](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/TCP_CLOSE.svg/375px-TCP_CLOSE.svg.png)
 * 	TCP의 4-way handshaking 방식을 예로 들면, 연결 종료시에 Initiator와 Receiver는 다음과 같은 과정을 거치게 된다.
-		1. Initiator가 `FIN`송신
-		2. Receiver가 1번의 `FIN` 수신 후 확인의 의미로 `ACK` 송신
-		3. Receiver는 애플리케이션에 정의된 종료 작업을 수행하고 이것이 완료되면 자신도 `FIN`을 송신한다.
-		4. Initiator가 `FIN` 수신 후 이에 대한 `ACK` 송신
+		1. Initiator가 `FIN`송신      
+		2. Receiver가 1번의 `FIN` 수신 후 확인의 의미로 `ACK` 송신      
+		3. Receiver는 애플리케이션에 정의된 종료 작업을 수행하고 이것이 완료되면 자신도 `FIN`을 송신한다.      
+		4. Initiator가 `FIN` 수신 후 이에 대한 `ACK` 송신      
 * 그런데 이 때, Receiver가 `FIN` 전송 전에 보냈던 패킷이 네트워크 사정으로 인해 (라우팅 단계에서 헤맸다든가 유실돼서 재전송했다든가) `FIN`보다 늦게 도착할 가능성이 있다.
 	* _TCP 모델에서 패킷의 도착순서는 보장되지 않는다!_
 * 이런 사태를 예방하기 위해 Initiator는 Receiver가 보낸 `FIN`을 수신하더라도 바로 세션을 종료하지 않고 일정 시간 동안 (혹시 올지도 모르는) 패킷을 기다리는 과정을 거친다.
