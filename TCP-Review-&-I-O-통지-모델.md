@@ -76,7 +76,7 @@
 **우아한 종료(Graceful Shutdown)**
 
 * ![TCP Connection termination](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/TCP_CLOSE.svg/375px-TCP_CLOSE.svg.png)
-* 	TCP의 4-way handshaking 방식을 예로 들면, 연결 종료시에 Initiator와 Receiver는 다음과 같은 과정을 거치게 된다.
+* 	TCP의 4-way handshaking 방식을 예로 들면, 연결 종료시에 Initiator와 Receiver는 다음과 같은 과정을 거치게 된다.    
 		1. Initiator가 `FIN`송신      
 		2. Receiver가 1번의 `FIN` 수신 후 확인의 의미로 `ACK` 송신      
 		3. Receiver는 애플리케이션에 정의된 종료 작업을 수행하고 이것이 완료되면 자신도 `FIN`을 송신한다.      
