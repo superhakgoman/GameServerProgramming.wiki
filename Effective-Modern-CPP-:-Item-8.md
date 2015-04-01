@@ -1,4 +1,4 @@
-#Item 8 : Prefer nullptr to 0 and NULL.#
+#Item 8 : Prefer `nullptr` to 0 and `NULL`.#
 
 * 0은 `int`고 포인터가 아니다.
 * 만약 포인터가 사용되어야 할 곳에 0이 들어가 있다면 C++이 그것을 Null 포인터로 해석할 것이지만, 이건 차선책일 뿐이다.
